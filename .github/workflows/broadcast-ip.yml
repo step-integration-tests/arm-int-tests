@@ -8,7 +8,7 @@ jobs:
     runs-on: ubuntu-26.04
     steps:
 
-      - uses: step-security/harden-runner@rc
+      - uses: step-security/harden-runner@a0aec960f8e7f7f2a0335a089fb53d28a4bedeab # rc
         with:
           egress-policy: block
           allowed-endpoints: >
